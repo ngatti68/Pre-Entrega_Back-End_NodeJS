@@ -1,0 +1,13 @@
+{
+  "name": "pre-entrega_backend-nodejs",
+  "version": "1.0.0",
+  "description": "Este proyecto forma parte de la Pre-Entrega del curso de Backend con Node.js. El objetivo es integrar conceptos clave como estructuras de código, consumo de APIs y lógica dinámica para construir una herramienta funcional que permita gestionar productos de una tienda en línea directamente desde la terminal.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Norberto Gatti",
+  "license": "MIT",
+  "type": "module"
+}
